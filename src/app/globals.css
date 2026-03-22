@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-violet-50 via-purple-50 to-indigo-100 min-h-screen;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .todo-checkbox {
+    @apply w-5 h-5 rounded-full border-2 border-gray-300 flex-shrink-0 cursor-pointer
+           flex items-center justify-center transition-all duration-200
+           hover:border-violet-400;
+  }
+
+  .todo-checkbox.checked {
+    @apply bg-violet-500 border-violet-500;
+  }
+
+  .filter-tab {
+    @apply px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200
+           text-gray-500 hover:text-violet-600 hover:bg-violet-50 cursor-pointer;
+  }
+
+  .filter-tab.active {
+    @apply bg-violet-600 text-white hover:bg-violet-600 hover:text-white shadow-sm;
+  }
+}
