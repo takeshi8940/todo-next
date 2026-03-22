@@ -1,0 +1,7 @@
+@startuml
+User -> Frontend: ログイン
+Frontend -> Backend: 認証リクエスト
+Backend -> DB: ユーザー確認
+DB --> Backend: OK
+Backend --> Frontend: 成功
+@enduml
